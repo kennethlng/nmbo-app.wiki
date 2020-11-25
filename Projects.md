@@ -1,5 +1,3 @@
-# Projects
-
 ## Fields
 
 ### `opened_on`
